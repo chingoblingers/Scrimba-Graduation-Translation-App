@@ -13,9 +13,29 @@
     <p> Text To translate </p>
     <textarea> </textarea>
     <p> Select language </p>
-    <input type="radio" name="lang" value="French" id="french">
-    <input type="radio" name="lang" value="Spanish" id="spanish">
-    <input type="radio" name="lang" value="Japanese" id="Japanese">
+<div class="radio-holder">
+    <div class="radio">   
+        <label for="french"> 
+        <input type="radio" name="lang" value="French" id="french">
+        <span> French </span>
+        <img src="./assets/fr-flag.png">
+        </label>
+    </div>
+    <div class="radio">    
+        <label for="spanish"> 
+        <input type="radio" name="lang" value="Spanish" id="spanish">
+        <span> Spanish </span> 
+        <img src="./assets/sp-flag.png">
+        </label>
+    </div>
+    <div class="radio">
+        <label for="japanese"> 
+        <input type="radio" name="lang" value="Japanese" id="japanese">
+        <span> Japanese </span> 
+        <img src="./assets/jpn-flag.png">
+        </label>
+    </div>
+</div>
     <button> Translate </button>
     </section>
 </main>    
