@@ -22,7 +22,7 @@
     <p> Text To translate </p>
     <textarea id="input-text"> </textarea>
     <p> Select language </p>
-<div class="radio-holder">
+<div class="radio-holder" id="radio-territory">
     <div class="radio">   
         <label for="french"> 
         <input type="radio" name="lang" value="French" id="french">
@@ -45,10 +45,11 @@
         </label>
     </div>
 </div>
-    <button> Translate </button>
+    <button id="submit-btn"> Translate </button>
     </section>
 </main>    
 
-<script src="./index.js"> </script>    
+<script src="https://cdn.jsdelivr.net/npm/@google/generative-ai@latest/dist/client.umd.js"></script>
+<script src="./index.js" defer></script>
 </body>
 </html>
